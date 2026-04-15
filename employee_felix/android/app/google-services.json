@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "756433858445",
+    "firebase_url": "https://employee-db-a6e33-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "employee-db-a6e33",
+    "storage_bucket": "employee-db-a6e33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:756433858445:android:0cae97fb00d6ab708ed7c4",
+        "android_client_info": {
+          "package_name": "com.example.employee_felix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACy5HIp85nwUyuDSZ-chldwhbZRnINF70"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
